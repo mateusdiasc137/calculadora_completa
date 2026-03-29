@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">calculadora_completa</string>
+    <string name="del">&lt;&lt;</string>
+    <string name="minus">" - "</string>
+    <string name="plus">" + "</string>
+    <string name="mul">" x "</string>
+    <string name="div">" / "</string>
+    <string name="clear">C</string>
+    <string name="error_msg">ERROR</string>
+</resources>
