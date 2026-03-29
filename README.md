@@ -1,0 +1,1 @@
+*OBS*: para uma melhor experiencia usar app no modo claro.
